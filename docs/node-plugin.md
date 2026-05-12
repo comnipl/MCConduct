@@ -1,5 +1,6 @@
-# MCConduct Node Pluginification)で通信をします。
-
+# MCConduct Node Plugin
+MCConductによって管理されるマインクラフトサーバーや、プロキシに導入するプラグインです。
+WebSocketサーバー (orchestrator) と[JSON-RPC 2.0](https://www.jsonrpc.org/specification)で通信をします。
 本ドキュメント中の JSON 例では、メッセージの方向を以下の記号で表します。
 
 - `-->` : ノードプラグイン → Orchestrator への送信
